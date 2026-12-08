@@ -62,7 +62,7 @@ Key points:
 <img width="1076" height="1356" alt="image" src="https://github.com/user-attachments/assets/b9e7c6f6-ff80-417a-ac48-f7eb8bf6e9d7" />
 
 
-<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
+<img width="1080" height="859" alt="image" src="https://github.com/user-attachments/assets/a8d310ef-c88b-48c2-9160-482b4aee007e" />
 
 ## TABULATION LASER Characteristics (1310 nm)
 
