@@ -66,13 +66,14 @@ Key points:
 
 ## TABULATION LASER Characteristics (1310 nm)
 
-<img width="1600" height="1577" alt="image" src="https://github.com/user-attachments/assets/149a7a4c-815c-4c17-bd0a-9d862b3db0a0" />
+<img width="1080" height="910" alt="WhatsApp Image 2026-12-08 at 10 16 20 AM" src="https://github.com/user-attachments/assets/6bb9cac5-5145-4055-8f4d-515220d3fb18" />
+
 
 ---
 
 ## MODEL GRAPH
 *(Insert IV characteristics graph and optical power plots here)*
-<img width="1344" height="1080" alt="image" src="https://github.com/user-attachments/assets/d56563b5-a38f-4571-a346-d05d98336bc2" />
+<img width="1037" height="1280" alt="WhatsApp Image 2026-12-08 at 10 12 05 AM" src="https://github.com/user-attachments/assets/ff7f32fb-be69-4108-8196-5673b8d838b5" />
 
 ---
 
